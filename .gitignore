@@ -1,0 +1,19 @@
+# Dependencias de Node
+node_modules/
+
+# Carpetas de compilación
+dist/
+servidor/dist/
+cliente/dist/
+
+# Variables de entorno locales
+.env
+.env.local
+servidor/.env
+cliente/.env
+cliente/.env.local
+
+# Archivos de registro y sistema
+*.log
+.DS_Store
+Thumbs.db
